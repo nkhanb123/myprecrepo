@@ -1,0 +1,1 @@
+print('this is new pakistan', 'this is new headline')
